@@ -6,6 +6,11 @@ public class SwitchStringPrimer {
         Scanner scanner = new Scanner(System.in);
 
         System.out.print("Unesi dan u nedelji: ");
+        System.out.println("Test");
+        System.out.println("Test");
+        System.out.println("Test");
+        System.out.println("Test");
+        System.out.println("Test");
         String dan = scanner.nextLine().toLowerCase(); // pretvaramo u mala slova radi lakšeg poređenja
 
         switch (dan) {
@@ -29,7 +34,7 @@ public class SwitchStringPrimer {
                 System.out.println("Vikend je! Odmor!");
                 break;
             default:
-                System.out.println("Nepoznat dan, proveri unos.");
+                System.out.println("Nepoznat dan, proveri molim te unos.");
         }
 
         scanner.close();
