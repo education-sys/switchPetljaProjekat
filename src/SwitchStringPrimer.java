@@ -31,7 +31,7 @@ public class SwitchStringPrimer {
                 break;
             case "subota":
             case "nedelja":
-                System.out.println("Vikend je! Odmor!");
+                System.out.println("Vikend");
                 break;
             default:
                 System.out.println("Nepoznat dan proveri molim te unos.");
