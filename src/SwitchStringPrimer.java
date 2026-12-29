@@ -34,7 +34,7 @@ public class SwitchStringPrimer {
                 System.out.println("Vikend je! Odmor!");
                 break;
             default:
-                System.out.println("Nepoznat dan, proveri molim te unos.");
+                System.out.println("Nepoznat dan proveri molim te unos.");
         }
 
         scanner.close();
